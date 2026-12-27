@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-044557-0CE5-FerudunSquareSideTriangleTiling",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "89c8cef092496f02e3c3a108e5444cff79066321ccb5144534d6f8414f258bf0",
+      "source": {
+        "revision": "669a1b1a60791a5ee1573afc82d533f366bf0ff4",
+        "path": "README.md",
+        "sha256": "e405f726878f128d703a7d681c58fbfa9e9e777b27eaa70880fff0df6a1a8965",
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the first construction on line eight.",
+        "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples."
+      },
+      "reading": {
+        "en": {
+          "statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$, when $n=k^2$ there is such a tiling in which each piece is an equilateral triangle of side $k$.",
+          "title": "Triangular pieces for a square side length",
+          "value": "The construction gives a triangular model for every square side length and identifies the shape used in the finite uniqueness claim."
+        },
+        "zh": {
+          "statement": "在单位三角格中，对整数 $n\\ge1$ 取边长为 $n$ 的正三角形。把它的 $n^2$ 个单位三角形分成 $n$ 块不编号的拼块，每块含 $n$ 格，块内任意两格能沿共用整条边的格子相连。任意一块都能通过保持整个三角格的平移、旋转、反射或其复合移到另一块上。\n\n对每个整数 $k\\ge1$，当 $n=k^2$ 时，存在这样的铺法，且每块都是边长为 $k$ 的正三角形。",
+          "title": "用正三角形拼块铺满边长为平方数的正三角形",
+          "value": "这种构造适用于每个平方数边长，也明确了有限范围唯一性陈述中的拼块形状。"
+        }
+      }
+    }
+  }
 }
