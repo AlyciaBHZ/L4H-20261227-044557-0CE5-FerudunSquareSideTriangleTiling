@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "89c8cef092496f02e3c3a108e5444cff79066321ccb5144534d6f8414f258bf0",
-      "source": {
-        "revision": "669a1b1a60791a5ee1573afc82d533f366bf0ff4",
-        "path": "README.md",
-        "sha256": "e405f726878f128d703a7d681c58fbfa9e9e777b27eaa70880fff0df6a1a8965",
-        "authors": [
-          "Alper Ferudun"
-        ],
-        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the first construction on line eight.",
-        "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples."
-      },
       "reading": {
         "en": {
           "statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$, when $n=k^2$ there is such a tiling in which each piece is an equilateral triangle of side $k$.",
@@ -35,7 +23,43 @@
           "title": "用正三角形拼块铺满边长为平方数的正三角形",
           "value": "这种构造适用于每个平方数边长，也明确了有限范围唯一性陈述中的拼块形状。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The parameter begins at one and has no upper bound.",
+        "correspondence": {
+          "conclusion": "The auxiliary finite set contains exactly the cells of the triangle whose side is the parameter. Each piece is a grid image of this set. Translations also account for the different planes of barycentric coordinates at the two sizes. The smallest case is a single cell.",
+          "correspondence": "The three coordinates are the barycentric coordinates of a cell centre in the large triangle multiplied by three times its side length. Positive triples with common residue one or two encode the two cell orientations. Neighbouring centres differ by a permutation of a vector with components one, one and negative two, or its negative. This is precisely squared length six in these coordinates. Every nonempty proper subset of a piece must have an adjacent cell across the cut. A common sign and one permutation yield the twelve linear grid symmetries. The added triple is divisible by three coordinatewise. Since the nonempty image also has coordinate sum three times the side, this permits exactly the translations of the lattice in its affine plane. Finite sets of pieces omit labels, and the two final conditions require coverage and disjointness. The auxiliary finite set contains exactly the cells of the triangle whose side is the parameter. Each piece is a grid image of this set. Translations also account for the different planes of barycentric coordinates at the two sizes. The smallest case is a single cell.",
+          "definitions": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+          "hypotheses": "Every positive integer scale factor.",
+          "reviewer": "site-review-pci3jbsodlnmUqg5kp1yyPik-cJKIPKg5S0D9xTxXaM",
+          "scope": "The parameter begins at one and has no upper bound.",
+          "source_statement": "For an integer $n\\ge1$, take the equilateral triangle of side $n$ on the unit triangular grid. Partition its $n^2$ unit triangles into $n$ unlabelled pieces of $n$ cells each. The cells of each piece must be connected by paths across full edges. Any piece must be movable onto any other by a symmetry of the infinite triangular grid, allowing translations, rotations and reflections.\n\nFor every integer $k\\ge1$, when $n=k^2$ there is such a tiling in which each piece is an equilateral triangle of side $k$."
+        },
+        "dependencies": "Finite sets of cells, permutations of three coordinates, integer arithmetic and symmetries of the triangular grid.",
+        "domains": "Positive integer sides in the triangular grid. A tiling partitions all unit cells into as many unlabelled congruent edge-connected pieces as the side length. Reflections are allowed.",
+        "evidence": {
+          "audit_sha256": "e63c804f18705c808ce65cca46ca831dc82d1c6847e5f57cbd2bb86d06a71175",
+          "owner_pull_request": 1,
+          "proposal_sha256": "057acf3018a6b325e64b050a3a37c5a744f16d9c2ec9591cddc54b0c8ea711d7"
+        },
+        "nonvacuity": "The single cell gives a tiling at side one.",
+        "preparer": "site-publication-669a1b1a60791a5ee1573afc82d533f366bf0ff4",
+        "reviewer": "site-review-pci3jbsodlnmUqg5kp1yyPik-cJKIPKg5S0D9xTxXaM",
+        "source_sha256": "e405f726878f128d703a7d681c58fbfa9e9e777b27eaa70880fff0df6a1a8965",
+        "target_digest": "89c8cef092496f02e3c3a108e5444cff79066321ccb5144534d6f8414f258bf0"
+      },
+      "source": {
+        "authors": [
+          "Alper Ferudun"
+        ],
+        "locator": "Alper Ferudun, OEIS A397706, revision fifty-five, lines four to eight, the first construction on line eight.",
+        "path": "README.md",
+        "prior_credit": "Alper Ferudun described the construction in the comments and illustrated it with examples.",
+        "revision": "669a1b1a60791a5ee1573afc82d533f366bf0ff4",
+        "sha256": "e405f726878f128d703a7d681c58fbfa9e9e777b27eaa70880fff0df6a1a8965"
+      },
+      "state": "ready",
+      "target_digest": "89c8cef092496f02e3c3a108e5444cff79066321ccb5144534d6f8414f258bf0"
     }
   }
 }
